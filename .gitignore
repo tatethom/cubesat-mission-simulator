@@ -1,0 +1,16 @@
+# Local environments and Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Downloaded ephemeris and temporary files
+data/*.bsp
+*.tmp
+.DS_Store
+Thumbs.db
+# Large intermediate outputs (recreated by stage scripts)
+results/lifetime_timeseries.csv
+results/thermal_timeseries.csv
+# The published dashboard is docs/index.html
+results/mission_control_v2.html
