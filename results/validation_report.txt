@@ -1,0 +1,78 @@
+CUBESAT ENGINEERING VALIDATION
+==============================================
+Output-based consistency checks; not flight qualification.
+PASS: 69  FAIL: 0  SKIP: 1
+
+                    area                                                                        check result                                                                                                     detail
+                  Inputs                                                         fleet_orbit_data.csv   PASS                                                                                                 7,205 rows
+                  Inputs                                                fleet_communications_data.csv   PASS                                                                                                43,205 rows
+                  Inputs                                                            fleet_summary.csv   PASS                                                                                                     5 rows
+                  Inputs                                                       operations_summary.csv   PASS                                                                                                   400 rows
+                  Inputs                                                 operations_timeseries.csv.gz   PASS                                                                                               576,400 rows
+Orbit and communications                                           Five distinct reference satellites   PASS                                                                                               5 satellites
+Orbit and communications                                                   Distinct NORAD identifiers   PASS                                                                                             5 distinct IDs
+Orbit and communications                                                      CO-65: full minute grid   PASS                                                                                               1441 records
+Orbit and communications                                                     CO-65: geographic bounds   PASS                                                                Latitude and longitude within valid degrees
+Orbit and communications                                                CO-65: LEO altitude and speed   PASS                                                              Altitude 531.8–568.5 km; speed 7.57–7.60 km/s
+Orbit and communications                                                    CO-65: illumination flags   PASS                                                                                    Boolean sunlight states
+Orbit and communications                                                    CroCube: full minute grid   PASS                                                                                               1441 records
+Orbit and communications                                                   CroCube: geographic bounds   PASS                                                                Latitude and longitude within valid degrees
+Orbit and communications                                              CroCube: LEO altitude and speed   PASS                                                              Altitude 356.1–374.2 km; speed 7.69–7.70 km/s
+Orbit and communications                                                  CroCube: illumination flags   PASS                                                                                    Boolean sunlight states
+Orbit and communications                                                    GRBBeta: full minute grid   PASS                                                                                               1441 records
+Orbit and communications                                                   GRBBeta: geographic bounds   PASS                                                                Latitude and longitude within valid degrees
+Orbit and communications                                              GRBBeta: LEO altitude and speed   PASS                                                              Altitude 537.8–565.7 km; speed 7.58–7.60 km/s
+Orbit and communications                                                  GRBBeta: illumination flags   PASS                                                                                    Boolean sunlight states
+Orbit and communications                                                  SwissCube: full minute grid   PASS                                                                                               1441 records
+Orbit and communications                                                 SwissCube: geographic bounds   PASS                                                                Latitude and longitude within valid degrees
+Orbit and communications                                            SwissCube: LEO altitude and speed   PASS                                                              Altitude 682.9–710.4 km; speed 7.50–7.52 km/s
+Orbit and communications                                                SwissCube: illumination flags   PASS                                                                                    Boolean sunlight states
+Orbit and communications                                                      XI-IV: full minute grid   PASS                                                                                               1441 records
+Orbit and communications                                                     XI-IV: geographic bounds   PASS                                                                Latitude and longitude within valid degrees
+Orbit and communications                                                XI-IV: LEO altitude and speed   PASS                                                              Altitude 808.4–841.6 km; speed 7.43–7.45 km/s
+Orbit and communications                                                    XI-IV: illumination flags   PASS                                                                                    Boolean sunlight states
+Orbit and communications                                             CO-65: full 10-second radio grid   PASS                                                                                               8641 records
+Orbit and communications                                                 CO-65: 10° contact threshold   PASS                                                                                  Geometric visibility only
+Orbit and communications                                           CroCube: full 10-second radio grid   PASS                                                                                               8641 records
+Orbit and communications                                               CroCube: 10° contact threshold   PASS                                                                                  Geometric visibility only
+Orbit and communications                                           GRBBeta: full 10-second radio grid   PASS                                                                                               8641 records
+Orbit and communications                                               GRBBeta: 10° contact threshold   PASS                                                                                  Geometric visibility only
+Orbit and communications                                         SwissCube: full 10-second radio grid   PASS                                                                                               8641 records
+Orbit and communications                                             SwissCube: 10° contact threshold   PASS                                                                                  Geometric visibility only
+Orbit and communications                                             XI-IV: full 10-second radio grid   PASS                                                                                               8641 records
+Orbit and communications                                                 XI-IV: 10° contact threshold   PASS                                                                                  Geometric visibility only
+Orbit and communications                                            LEO period and inclination sanity   PASS                                         Broad physical bounds; no comparison against independent ephemeris
+              Operations                                                         400 unique scenarios   PASS                                                                                 400 rows; 0 duplicate keys
+              Operations                                                 Complete experimental matrix   PASS                                                                       0 missing, 0 unexpected combinations
+              Operations                                                          Valid status labels   PASS                                                                  {'WARNING': 206, 'PASS': 112, 'FAIL': 82}
+              Operations                                             Summary bounds: solar_health_pct   PASS                                                                                    Expected range 0 to 100
+              Operations                                           Summary bounds: battery_health_pct   PASS                                                                                    Expected range 0 to 100
+              Operations                                            Summary bounds: usable_battery_wh   PASS                                                                                    Expected range 0 to inf
+              Operations                                           Summary bounds: unserved_energy_wh   PASS                                                                                    Expected range 0 to inf
+              Operations                                            Summary bounds: safe_mode_minutes   PASS                                                                                   Expected range 0 to 1440
+              Operations                                           Summary bounds: data_downlinked_mb   PASS                                                                                    Expected range 0 to inf
+              Operations                                                Timeline matches summary keys   PASS                                                                   400 timeline scenarios; 400 summary keys
+              Operations                                                    Complete 24-hour timeline   PASS                                                                                      0 violating scenarios
+              Operations                                                 Charge remains within 0–100%   PASS                                                                                      0 violating scenarios
+              Operations                                                    Temperature values finite   PASS                                                                                      0 violating scenarios
+              Operations                                                 Nonnegative solar generation   PASS                                                                                      0 violating scenarios
+              Operations                                 Nonnegative loads and payload ≤ total demand   PASS                                                                                      0 violating scenarios
+              Operations                                                     Storage capacity 0–16 MB   PASS                                                                                      0 violating scenarios
+              Operations                                          Downlink cumulative and nonnegative   PASS                                                                                      0 violating scenarios
+              Operations                                       Summary minimum charge matches samples   PASS                                                                                      0 violating scenarios
+              Operations                                     Summary peak temperature matches samples   PASS                                                                                      0 violating scenarios
+              Operations                                       Summary final downlink matches samples   PASS                                                                                      0 violating scenarios
+              Operations                    PASS scenarios respect hard temperature and charge limits   PASS                                                                                      0 violating scenarios
+              Operations                                PASS scenarios meet modeled electrical demand   PASS                                                                                      0 violating scenarios
+              Operations                          Unserved energy cannot exceed total demanded energy   PASS                                                                                      0 violating scenarios
+              Operations                                               Independent energy ledger (Wh)   PASS                                                                                      0 violating scenarios
+              Operations                                                 Independent data ledger (MB)   PASS                                                                                      0 violating scenarios
+              Operations                                                   Exact mission status logic   PASS                                                                                      0 violating scenarios
+              Operations                                     Battery capacity step at fault injection   PASS                                                                                      0 violating scenarios
+                Lifetime Health starts at 100%, decays monotonically, capacity follows battery health   PASS                                                                                     0 violating groups; []
+                Lifetime                                   Independent battery aging-rate calibration   SKIP Requires source assumptions, cycling history and external cell test data; monotonicity is not calibration.
+   Controller and faults                                                    Paired controller results   PASS                                                   200 pairs; protected failures 1; unprotected failures 81
+   Controller and faults                                Protection reduces aggregate modeled failures   PASS                                                                   81 → 1 failures (same modeled scenarios)
+   Controller and faults                                                Solar fault acts after hour 8   PASS                                                                           50 comparisons; 0 violations; []
+
+SKIP means insufficient evidence, not a pass. A scenario FAIL is distinct from a validation FAIL.
