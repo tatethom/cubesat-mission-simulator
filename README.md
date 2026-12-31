@@ -5,9 +5,9 @@
 
 A Python-based systems simulation integrating five real-satellite reference orbits, hypothetical spacecraft hardware, battery and solar degradation, thermal behavior, ground contact, data storage and rule-based autonomous fault protection. The simulations are not operational satellite telemetry or flight-qualified hardware predictions.
 
-[Open the interactive Mission Control dashboard](docs/index.html) · [Engineering technical report (PDF)](docs/CubeSat_Technical_Report.pdf) · [Validation results](results/validation_report.csv)
+[Open the live interactive Mission Control dashboard](https://tatethom.github.io/cubesat-mission-simulator/) · [Engineering technical report (PDF)](docs/CubeSat_Technical_Report.pdf) · [Validation results](results/validation_report.csv)
 
-For the interactive HTML, download `docs/index.html` and open it in a current Chrome or Edge browser, or enable GitHub Pages from `main` / `docs`. GitHub's ordinary file viewer does not execute the dashboard. Internet connectivity may be needed for geographic map outlines.
+The dashboard is published through GitHub Pages. For offline use, download `docs/index.html` and open it in a current Chrome or Edge browser. GitHub's ordinary file viewer does not execute the dashboard. Internet connectivity may be needed for geographic map outlines.
 
 ## Results at a glance
 
