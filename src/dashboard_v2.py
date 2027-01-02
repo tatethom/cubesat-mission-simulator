@@ -160,7 +160,7 @@ start().catch(fail);
 def add_dashboard_security_policy(html):
     """Restrict scripts to the exact embedded Plotly and application code."""
     html = html.replace("\r\n", "\n").replace("\r", "\n")
-    scripts = re.findall(r'<script(?:\\s[^>]*)?>(.*?)</script>', html, re.S | re.I)
+    scripts = re.findall(r'<script(?:\s[^>]*)?>(.*?)</script>', html, re.S | re.I)
     if len(scripts) != 2:
         raise ValueError('Expected exactly two embedded scripts')
     hashes = ' '.join("'sha256-" + base64.b64encode(hashlib.sha256(script.encode('utf-8')).digest()).decode('ascii') + "'" for script in scripts)
